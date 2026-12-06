@@ -4,29 +4,23 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Maximilian Roos</title>
-    <link rel="icon" href="data:," />
     <style>
       :root {
         color-scheme: light dark;
       }
       body {
-        font-family: system-ui, -apple-system, sans-serif;
+        font-family: system-ui, sans-serif;
         line-height: 1.6;
-        max-width: 44rem;
+        max-width: 40rem;
         margin: 3.5rem auto;
         padding: 0 1.25rem;
-        color: #1a1a1a;
-        background: #ffffff;
       }
       h1 {
         font-size: 1.25rem;
-        font-weight: 600;
         margin: 0 0 0.25rem;
       }
       .links {
         margin: 0 0 2rem;
-        font-size: 0.95rem;
-        color: #555;
       }
       ul {
         list-style: none;
@@ -35,27 +29,10 @@
       }
       li {
         margin-bottom: 0.65rem;
-      }
-      a {
-        color: #0b57d0;
-        text-decoration-thickness: 1px;
-        text-underline-offset: 2px;
+        text-wrap: pretty;
       }
       .desc {
-        color: #555;
-      }
-      @media (prefers-color-scheme: dark) {
-        body {
-          color: #e6e6e6;
-          background: #111111;
-        }
-        a {
-          color: #7ab3ff;
-        }
-        .links,
-        .desc {
-          color: #a0a0a0;
-        }
+        opacity: 0.72;
       }
     </style>
   </head>
@@ -97,11 +74,11 @@
         </li>
         <li>
           <a href="https://github.com/max-sixty/jean-claude">jean-claude</a>
-          <span class="desc">— Claude Code plugin for Gmail, Google Calendar, Google Drive, and iMessage</span>
+          <span class="desc">— Claude Code plugin for email, calendar, documents, and messaging</span>
         </li>
         <li>
           <a href="https://github.com/max-sixty/cargo-affected">cargo-affected</a>
-          <span class="desc">— Run only the Rust tests affected by your changes</span>
+          <span class="desc">— Rust test runner that runs only tests affected by your changes</span>
         </li>
         <li>
           <a href="https://github.com/numbagg/numbagg">numbagg</a>
